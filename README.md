@@ -22,7 +22,9 @@ $ ./update.sh $BUILD_ID
 
 The development environment is managed using
 [Poetry](https://python-poetry.org/). If you need to make a non-trivial change
-you will want to install that so you can run the linters and formatters.
+you will want to install that so you can run the linters, formatters, and tests.
+Once installed, run `poetry install` in this directory to install the
+development dependencies.
 
 Run the type checker and linter with `make lint`.
 
